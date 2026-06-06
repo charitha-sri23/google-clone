@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Google</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 80px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .logo span:nth-child(1) { color: #4285F4; }
+        .logo span:nth-child(2) { color: #EA4335; }
+        .logo span:nth-child(3) { color: #FBBC05; }
+        .logo span:nth-child(4) { color: #4285F4; }
+        .logo span:nth-child(5) { color: #34A853; }
+        .logo span:nth-child(6) { color: #EA4335; }
+
+        .search-box {
+            width: 500px;
+            padding: 12px 20px;
+            border: 1px solid #dcdcdc;
+            border-radius: 25px;
+            outline: none;
+            font-size: 16px;
+        }
+
+        .buttons {
+            margin-top: 25px;
+        }
+
+        .buttons button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: 1px solid #f2f2f2;
+            background: #f8f9fa;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .buttons button:hover {
+            border: 1px solid #c6c6c6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo">
+        <span>G</span><span>o</span><span>o</span>
+        <span>g</span><span>l</span><span>e</span>
+    </div>
+
+    <input type="text" class="search-box" placeholder="Search Google or type a URL">
+
+    <div class="buttons">
+        <button>Google Search</button>
+        <button>I'm Feeling Lucky</button>
+    </div>
+
+</body>
+</html>
